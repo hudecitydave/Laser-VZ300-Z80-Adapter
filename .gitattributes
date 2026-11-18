@@ -1,0 +1,6 @@
+# keep manufacturing data byte-exact (verified files)
+hardware/** -text
+*.kicad_pcb -text
+*.zip binary
+*.pdf binary
+*.png binary
