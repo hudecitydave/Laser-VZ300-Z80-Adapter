@@ -1,0 +1,17 @@
+Pos;Reichelt Artikel-Nr.;Menge;Bezeichnung (Reichelt);Fuer;Preis/Stk (Stand 16.11.2026, inkl. MwSt.);Hinweis
+1;74HCT 151;2;CMOS-Logik-Multiplexer, 8-Eingaenge, DIL-16;U3 (+1 Reserve);0,82 EUR;
+2;74HCT 00;2;NAND-Gate, 2-Input, 4,5 ... 5,5 V, DIL-14 (TI);U4 (+1 Reserve);0,55 EUR;
+3;74HCT 163;3;Counter, 4-Bit, 4,5 ... 5,5 V, DIP-16 (TI);U5, U6 (+1 Reserve);0,47 EUR;Ersatz fuer 74ACT163 (bei Reichelt nicht erhaeltlich), siehe Anleitung
+4;GS 40P;2;IC-Sockel, 40-polig, superflach, gedreht, vergoldet (15,24 mm);U1 + 1x als Loethilfe fuer P1;0,70 EUR;
+5;GS 28P;1;IC-Sockel, 28-polig, superflach, gedreht, vergoldet (15,24 mm);U2;0,50 EUR;Nicht GS 28P-S (schmal)
+6;GS 16P;3;IC-Sockel, 16-polig, superflach, gedreht (7,62 mm);U3, U5, U6 (optional);0,25 EUR;
+7;GS 14P;1;IC-Sockel, 14-polig, superflach, gedreht (7,62 mm);U4 (optional);0,25 EUR;
+8;BKL 10120536;2;Praezisions-Stiftleiste 20-polig, 2,54 mm, vergoldet;P1 (Stecker in den Z80-Sockel);1,85 EUR;Stiftdurchmesser bei Reichelt nicht angegeben - nach Erhalt messen (soll ca. 0,5 mm, rund)
+9;CL21B104KBCNNNC;10;MLCC 0805, 100 nF, 50 V, X7R (Samsung);C1-C6 (+Reserve);0,05 EUR;gleichwertig zu X7R-G0805 100N
+10;CL31A106KOHNNNE;2;MLCC 1206, 10 uF, 16 V, X5R (Samsung);C7 (+1 Reserve);0,15 EUR;
+11;SMD-0805 10,0K;2;SMD-Widerstand 0805, 10 kOhm, 1 %;R1 (+1 Reserve);0,05 EUR;
+12;SMD-0805 33,0;4;SMD-Widerstand 0805, 33 Ohm, 1 %;R2, R3 (+Reserve);0,03 EUR;
+13;SL 1X36G 2,54;1;36pol. Stiftleiste, gerade, RM 2,54 (3 Pins abbrechen);J2;0,30 EUR;Optional, Draehte koennen auch direkt eingeloetet werden
+14;62256-80;1;SRAM 32K x 8, 70 ns, DIL-28 (Reichelt: HM62256 = CY62256N);U2-IC;2,50 EUR;Im Warenkorb (vorhandener 62256 ist SMD und passt nicht)
+-;(nicht bei Reichelt);1;Z80 CPU DIP-40;U1-IC;-;Vorhandenen D780C aus dem VZ300 verwenden
+-;(nicht bei Reichelt);1;Leiterplatte;-;-;Gerber-ZIP bei JLCPCB/PCBWay/Aisler bestellen

@@ -1,0 +1,18 @@
+Pos;Referenz;Menge;Bauteil;Gehaeuse;Beispiel-Teilenummer / Quelle;Hinweis
+1;PCB;1;Leiterplatte 71 x 47 mm, 2 Lagen, 1,6 mm FR4, HASL bleifrei oder ENIG;-;VZ300_Z80_Adapter_v1.2_Gerber.zip;Min. Leiterbahn 0,25 mm / Abstand 0,2 mm / Bohrung 0,3 mm (Standard)
+2;P1;2;Praezisions-Stiftleiste rund, 1x20, RM 2,54, Stift ca. 0,5 mm;THT;z.B. Fischer Elektronik MK 05 (1x50, auf 2x20 kuerzen);Stecker in den Z80-Sockel. Stiftdurchmesser vor Kauf pruefen
+3;U1;1;IC-Praezisionsfassung DIP-40, 600 mil, offener Rahmen;THT;z.B. Preci-Dip 110-83-640-41-001101 (Reichelt/DigiKey);Fuer den Z80
+4;U1-IC;1;Z80 CPU;DIP-40;vorhandener D780C (optional Zilog Z84C0006PEG, nicht bei Reichelt);Siehe Anleitung: Taktverhaeltnis
+5;U2;1;IC-Praezisionsfassung DIP-28, 600 mil;THT;z.B. Preci-Dip 110-83-628-41-001101;-
+6;U2-IC;1;SRAM 62256 (32K x 8), 70-120 ns;DIP-28 600 mil;vorhanden / z.B. Alliance AS6C62256-55PCN;Nur untere 16 KB genutzt (A14 = GND)
+7;U3;1;74HCT151 8:1-Multiplexer;DIP-16;TI CD74HCT151E;RAM-Decoder 7800-B7FF
+8;U4;1;74HCT00 4x NAND;DIP-14;TI SN74HCT00N;RAM-Decoder
+9;U5;1;74HCT163 oder 74ACT163, 4-Bit-Zaehler synchron;DIP-16;Reichelt 74HCT 163 (TI) / sicherer: TI CD74ACT163E (DigiKey);CPU-Takt /5. Nicht HC/AC/LS. HCT laut TI-Datenblatt bei 25 C ausreichend (51 von 56 ns), ACT mit grosser Reserve
+10;U6;1;74HCT163 oder 74ACT163, 4-Bit-Zaehler synchron;DIP-16;Reichelt 74HCT 163 (TI) / TI CD74ACT163E (DigiKey);PAL-Takt /4 (unkritisch)
+11;U3-U6;4;IC-Fassung DIP-16 (3x) und DIP-14 (1x), optional;THT;beliebig (Praezision);Erleichtert Tausch; passt in den Abstand
+12;C1-C6;6;Kondensator 100 nF, X7R, 50 V;0805;beliebig;Abblockung
+13;C7;1;Kondensator 10 uF, X5R/X7R, 16 V;1206;beliebig;Puffer
+14;R1;1;Widerstand 10 kOhm;0805;beliebig;Pulldown SYSCLK
+15;R2,R3;2;Widerstand 33 Ohm;0805;beliebig;Serienwiderstaende Taktausgaenge
+16;J2;1;Stiftleiste 1x3 RM 2,54 (oder Draehte direkt einloeten);THT;beliebig;1=SYSCLK 2=PALCLK 3=GND
+17;-;2;Fadendraht ca. 5-10 cm (Kupferlackdraht oder Wire-Wrap);-;-;J2.1 an GA008-Pad 14, J2.2 an GA008-Pad 15

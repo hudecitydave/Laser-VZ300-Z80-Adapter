@@ -1,0 +1,20 @@
+== KiCad DRC
+violations 0 unconnected 0
+== Netzliste/Logik (verify.py)
+decoder: 0 mismatches over 65536 addresses x MREQ
+U5 -> R2: period 5 clocks, high 2  (seq [12, 13, 14, 15, 0, 12])
+U6 -> R3: period 4 clocks, high 2
+single-pad nets (Z80-only signals expected): []
+ALL CHECKS PASSED []
+== Gerber/Bohrdaten (gerbercheck.py)
+copper islands F=94 B=152, plated holes=205 (0 without copper ring)
+pads checked: 193, nets: 48
+GERBER CHECK PASSED
+== Gegenprobe mit eingebauten Fehlern
+Kurzschluss A12-A7:
+  SHORT between A12, A7, A8
+falsches Netz an U3.6:
+  SHORT between nRAMCE, nRD
+  OPEN: net nRD split into 2 copper islands
+== ZIP = Gerber-Ordner?
+11 Dateien, identisch: True

@@ -1,0 +1,13 @@
+# KiCad backups / caches
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+# script outputs
+tools/*.kicad_pcb
+tools/drc*.json
+tools/pads*.json
+tools/gerber/
+tools/mut*/
+__pycache__/
+*.pyc
