@@ -1,5 +1,8 @@
 # Changelog
 
+## Planned for the next PCB revision (v1.3)
+- Bottom silkscreen: source location URL `github.com/hudecitydave/Laser-VZ300-Z80-Adapter` (CERN-OHL-S v2 section 4).
+
 ## Unreleased
 - Licence: CERN-OHL-S v2 (hardware, docs, tools); firmware/deadtest stays MIT. Copyright hudecitydave.
 - Repository renamed to Laser-VZ300-Z80-Adapter.
