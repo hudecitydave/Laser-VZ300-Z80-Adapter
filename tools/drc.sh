@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 KC="/c/Program Files/KiCad/9.0/bin/kicad-cli.exe"
 "$KC" pcb drc --format json --severity-all -o drc.json ${1:-routed.kicad_pcb} >/dev/null
 "/c/Program Files/KiCad/9.0/bin/python.exe" -c "

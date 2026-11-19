@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Copyright hudecitydave 2026 - https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter
 """Independent check of the ROUTED board file.
 Pin functions come from KiCad's symbol libraries (pins.py), NOT from design.py."""
 import sys, pcbnew, itertools

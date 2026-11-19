@@ -125,7 +125,13 @@ What a desk check cannot catch is listed in the report. That is why the guide co
 
 ## License
 
-See [LICENSE](LICENSE). The firmware in `firmware/deadtest/` keeps its original MIT licence header (© Rhys Weatherley).
+Copyright hudecitydave 2026. This project is **Open Hardware**, licensed under the **[CERN-OHL-S v2](LICENSE)**, the strongly reciprocal CERN Open Hardware Licence.
+
+- You may use, study, modify, build and sell boards based on this design.
+- If you distribute modified designs or products made from them, you must release the modified design sources under the same licence.
+- Keep the source location visible where practicable: <https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter>.
+
+See [NOTICE](NOTICE) for the scope. The dead-test firmware in `firmware/deadtest/` stays under its original MIT licence (© Rhys Weatherley).
 
 ## Disclaimer
 

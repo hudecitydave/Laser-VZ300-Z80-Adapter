@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Copyright hudecitydave 2026 - https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter
 """Independent connectivity check of the MANUFACTURING FILES (Gerber + Excellon).
 Copper is rasterised from the Gerber files themselves; holes from the drill file.
 Only the intended pad->net list and pad positions are taken from the .kicad_pcb."""

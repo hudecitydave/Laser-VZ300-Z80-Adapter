@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Copyright hudecitydave 2026 - https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter
 """Simple 2-layer grid maze router for the VZ300 adapter.
 Works in board-local mm (x right, y to rear). Conservative clearances; KiCad DRC is the final judge."""
 import heapq, math

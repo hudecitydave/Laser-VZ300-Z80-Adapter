@@ -13,3 +13,5 @@ Kurzfassung auf Deutsch. Die ausführliche **Aufbau- und Inbetriebnahme-Anleitun
 - **Vor dem Bestellen:** Papierprobe mit [hardware/print/](hardware/print/) machen, mit 100 % drucken.
 
 Details zur Funktion (englisch): [docs/theory-of-operation.md](docs/theory-of-operation.md) · Prüfbericht: [docs/verification.md](docs/verification.md)
+
+**Lizenz:** Open Hardware unter **CERN-OHL-S v2**. Änderungen an Design oder Produkten müssen wieder offen unter derselben Lizenz veröffentlicht werden. Copyright hudecitydave 2026, siehe [LICENSE](LICENSE) und [NOTICE](NOTICE).

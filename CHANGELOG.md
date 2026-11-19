@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Licence: CERN-OHL-S v2 (hardware, docs, tools); firmware/deadtest stays MIT. Copyright hudecitydave.
+- Repository renamed to Laser-VZ300-Z80-Adapter.
+
 ## v1.2 – 2026-11-16 (current, boards ordered)
 - All logic ICs in DIP (74HCT151, 74HCT00, 2× 74HCT163/74ACT163); board 71 × 46.8 mm.
 - Board extends over the empty GA008 position; left edge clears the ROM, front edge 1.3 mm before the Z80 pin row (GA003 clearance).

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Copyright hudecitydave 2026 - https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter
 import re, sys
 S = r"C:/Program Files/KiCad/9.0/share/kicad/symbols/"
 TOK = re.compile(r'\(|\)|"[^"]*"|[^\s()]+')

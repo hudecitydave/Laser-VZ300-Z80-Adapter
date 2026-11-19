@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Copyright hudecitydave 2026 - https://github.com/hudecitydave/Laser-VZ300-Z80-Adapter
 # Single source of truth: parts, footprints, placement, netlist.
 # Board-local coordinates: x to the right, y towards the REAR of the VZ300 (up in view).
 # KiCad coordinates: X = 100 + x, Y = 100 + H - y  (KiCad Y grows downwards).
