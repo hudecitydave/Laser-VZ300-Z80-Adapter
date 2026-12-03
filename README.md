@@ -14,7 +14,7 @@ The eight 4116 DRAMs and GA008 are removed from the main board.
 
 | | |
 |---|---|
-| **Status** | v1.2: design frozen, boards ordered, **not yet built or tested on real hardware** |
+| **Status** | v1.2 built and installed in the author's VZ300: **CPU, clock dividers and 62256 program RAM work** (VZ ROM boots to the cursor, PAL colour present). A video-RAM / GA004-path fault on that machine is still being investigated and is not yet attributed. |
 | **Board** | 71 × 46.8 mm, 2 layers, 1.6 mm, all ICs through-hole (DIP), 7 SMD passives (0805/1206) |
 | **RAM** | 62256 (32 K × 8), lower 16 KB mapped to **7800H–B7FFH**, exactly like the original |
 | **Clocks** | SYSCLK 17.734 MHz → **CPUCLK 3.547 MHz (÷5)** and **PALCLK 4.434 MHz (÷4)** |

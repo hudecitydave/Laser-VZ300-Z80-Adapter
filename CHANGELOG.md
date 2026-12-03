@@ -4,6 +4,7 @@
 - Bottom silkscreen: source location URL `github.com/hudecitydave/Laser-VZ300-Z80-Adapter` (CERN-OHL-S v2 section 4).
 
 ## Unreleased
+- First board built: CPU, ÷5/÷4 clocks and 62256 RAM confirmed working in a VZ300; video-RAM fault on the test machine under investigation.
 - Licence: CERN-OHL-S v2 (hardware, docs, tools); firmware/deadtest stays MIT. Copyright hudecitydave.
 - Repository renamed to Laser-VZ300-Z80-Adapter.
 
